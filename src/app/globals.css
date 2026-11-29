@@ -350,3 +350,41 @@ h1 em,h2 em {font-weight:400}
 .cookie-banner .button,.cookie-reject {padding:12px 15px;font-size:11px;white-space:nowrap}
 .cookie-reject {background:transparent;border:1px solid var(--olive);cursor:pointer;color:var(--olive)}
 @media(max-width:760px){.cookie-banner {bottom:8px;left:8px;right:8px;flex-direction:column;align-items:stretch;gap:11px}.cookie-banner>div {justify-content:flex-end}}
+
+/* Maison Lulu — festival backstage catering and founder links */
+.restaurant-names a {display:inline-flex;align-items:center;border-bottom:1px solid rgba(48,61,48,.25);padding-bottom:5px}
+.founder-links {display:flex;flex-wrap:wrap;gap:22px;margin-top:22px;font-size:13px;font-weight:650}
+.founder-links a {text-decoration:underline;text-underline-offset:5px}
+.festival-hero {padding:104px 0 95px}
+.festival-hero h1 {font-size:clamp(64px,8vw,112px);line-height:.96;letter-spacing:-.04em;margin:28px 0}
+.festival-hero>p:not(.eyebrow) {max-width:660px;font-size:16px;line-height:1.9;margin-bottom:32px}
+.festival-offers {padding:90px 0;background:#EAECE1}
+.festival-offers h2,.festival-contact h2 {margin:20px 0 40px}
+.festival-options {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.festival-options article {border-top:1px solid rgba(48,61,48,.3);padding:22px 0}
+.festival-options article>span {font-size:11px;letter-spacing:.1em}
+.festival-options h3 {font-size:33px;margin:17px 0}
+.festival-options p {font-size:13px;line-height:1.8}
+.festival-note {font-size:11px;line-height:1.8;opacity:.73;margin:22px 0}
+.festival-contact {display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;padding:100px 0}
+.festival-contact>div:first-child>p:not(.eyebrow) {font-size:14px;line-height:1.9;margin-bottom:25px}
+.festival-form {padding:32px;background:#fffefa;border:1px solid rgba(48,61,48,.26)}
+.festival-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.festival-fields label {display:flex;flex-direction:column;gap:8px;font-size:12px;font-weight:650}
+.festival-fields label.wide {grid-column:1/-1}
+.festival-fields input,.festival-fields textarea {font:inherit;font-weight:400;font-size:13px;padding:13px;border:1px solid rgba(48,61,48,.3);border-radius:0;color:var(--olive);background:white;min-width:0;width:100%}
+.festival-consent {display:flex;gap:9px;font-size:11px;line-height:1.7;margin:23px 0}
+.festival-consent input {align-self:flex-start;margin-top:4px;accent-color:var(--olive)}
+.festival-consent a {text-decoration:underline}
+.festival-trap {position:absolute;left:-10000px;height:1px;width:1px;overflow:hidden}
+.festival-sent {background:#EAECE1;padding:44px}
+.festival-sent h3 {font-size:42px}
+@media(max-width:760px) {
+ .festival-hero {padding:72px 0 65px}
+ .festival-hero h1 {font-size:clamp(57px,12vw,87px)}
+ .festival-offers {padding:70px 0}
+ .festival-options,.festival-contact {grid-template-columns:1fr}
+ .festival-contact {padding:70px 0;gap:28px}
+ .festival-form {padding:23px}
+}
+@media(max-width:460px) {.festival-fields {grid-template-columns:1fr}}

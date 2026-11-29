@@ -3,7 +3,7 @@ export const dynamic = 'force-static';
 import type { MetadataRoute } from 'next';
 
 const base = 'https://maison-lulu.fr';
-const slugs = ['', '/nos-formules', '/entreprises', '/particuliers', '/a-propos', '/devis'];
+const slugs = ['', '/nos-formules', '/entreprises', '/particuliers', '/a-propos', '/devis', '/festival-avignon'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return slugs.map((slug) => ({

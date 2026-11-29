@@ -5,7 +5,7 @@ import { useState } from 'react';
 type PhotoProps = { name: string; alt: string; className?: string; label?: string };
 export function Photo({ name, alt, className = '', label }: PhotoProps) {
   const [failed, setFailed] = useState(false);
-  const extension = ['aperitif', 'cocktail', 'buffet'].includes(name) ? 'png' : 'webp';
+  const extension = ['hero', 'aperitif', 'cocktail', 'buffet'].includes(name) ? 'png' : 'webp';
   return (
     <div className={`photo ${className}`}>
       {!failed ? (

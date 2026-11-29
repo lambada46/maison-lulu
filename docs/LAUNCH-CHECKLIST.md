@@ -34,19 +34,31 @@
 
 ## Backlog — extensions commerciales
 
-### P1 — Festival d’Avignon : buffets de camarim / loges d’artistes
-- [ ] Étudier l’offre dédiée aux équipes du Festival d’Avignon (artistes, compagnies, techniciens, lieux de spectacle) : buffets de loge, repas froids, collations, horaires atypiques, livraison et contraintes d’accès
-- [ ] Définir les formats et prix adaptés aux commandes de petites et moyennes équipes, contraintes alimentaires, délais de commande, service et packaging
-- [ ] Vérifier les mots-clés et la demande avant de créer une page dédiée (hypothèse : `/festival-avignon/` ou `/buffets-loges/`)
-- [ ] Si le potentiel est confirmé, concevoir une page SEO / landing avec formulaire prérempli « Festival », appels à l’action et suivi des leads
-- [ ] Préparer la campagne de prospection et Google Ads suffisamment en amont du Festival 2027, sans attendre la haute saison
+### Festival d’Avignon — buffets de loge
+- [x] Page provisoire `/festival-avignon/` créée avec présentation de trois formats
+- [x] Formulaire personnalisé et endpoint `/api/festival` implémentés
+- [x] Lien vers la page ajouté au pied de page
+- [ ] **P0** Vérifier la publication de la page et tester le formulaire jusqu’à réception de l’e-mail
+- [ ] **P1** Définir les prestations, tarifs, conditions, délais, livraisons et contraintes des théâtres
+- [ ] **P1** Étudier SEO et prospection des compagnies pour le Festival 2027
 
-### P1 — Liens vers les maisons fondatrices
-- [ ] Ajouter des liens externes explicites vers les sites officiels de Chez Lulu et de Mamma Corsica, idéalement dans la section histoire / savoir-faire et dans le footer
-- [ ] Vérifier les URL officielles avant intégration (ne pas inventer l’adresse de Mamma Corsica)
-- [ ] Utiliser un libellé naturel : « Deux maisons, une même envie de bien recevoir » ; ne pas détourner les CTA de devis
+### Restaurants fondateurs
+- [x] Liens ajoutés sur le site vers https://chez-lulu.fr/ et https://mamma-corsica.fr/
+- [ ] **P1** Vérifier les liens et leur rendu sur ordinateur et mobile
 
-## Visuels temporaires
-- [x] Images des trois formules ajoutées sur GitHub et reliées au site
-- [x] Image provisoire du hero ajoutée par le propriétaire au dépôt (contrôle visuel après déploiement à faire)
-- [ ] Remplacer à terme les images IA de référence par des photos représentatives de prestations réellement proposées
+## Identité & photographies
+- [x] Images provisoires des trois formules et du hero importées ; chemins PNG adaptés au code
+- [x] Favicon SVG monogramme « L » vert olive et point terracotta implémenté
+- [ ] **P0** Confirmer que le dernier déploiement sert bien les images (404 signalés auparavant)
+- [ ] **P1** Vérifier l’affichage du favicon en clair / sombre et sur mobile
+- [ ] **P1** Ajouter des photos pour Entreprises, Particuliers et Savoir-faire
+- [ ] **P2** Remplacer à terme les images IA par des photos réelles
+
+## Priorités de la prochaine session
+1. **P0** Vérifier le dernier build Cloudflare, les pages et les images publiques
+2. **P0** Tester de bout en bout les demandes de devis standard et Festival (réception Resend)
+3. **P0** Valider tarifs, conditions commerciales et pages légales / RGPD avant ouverture et indexation
+4. **P1** Vérifier mobile, favicon, et compléter les visuels
+5. **P1** Configurer analytics, Search Console, conversions et préparer la prospection Festival / Google Ads
+
+_Statut « implémenté » = présent dans le dépôt ; fonctionnement public à valider._
